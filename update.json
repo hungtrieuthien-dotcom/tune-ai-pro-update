@@ -1,14 +1,14 @@
 {
-  "version": "2.0.25",
-  "tag": "v2.0.25",
-  "tag_name": "v2.0.25",
-  "name": "Tune AI Pro v2.0.25",
-  "notes": "Tune AI Pro v2.0.25 — Nâng Cấp Tiện Ích Riêng TH Audio v2.0 (Đọc ID + Giây Trực Tiếp Siêu Nhanh & Tương Thích Ngược 100%):\r\n- Nâng cấp tiện ích riêng tại C:\\Tune AI TH\\yt lên YouTube Bridge for TH Audio v2.0 (world: MAIN): lấy trực tiếp Video ID, tên bài và số giây từ YouTube player, không hiện [undefined][undefined] ở trang chủ/tìm kiếm, không kẹt tên hay giây cũ khi chuyển bài.\r\n- Bổ sung bộ đọc nhanh Win32 (<0.5ms, siêu nhẹ CPU) nhận trực tiếp [VIDEO_ID][GIÂY] ngay cả khi thu nhỏ hoặc che khuất trình duyệt (hỗ trợ song song cả chuẩn mới [VIDEO_ID][GIÂY] lẫn chuẩn cũ [45s] cho 100% khách hàng cũ).\r\n- Cập nhật nút Mở Nhanh Trang Cài Đặt Tiện Ích trỏ chuẩn về C:\\Tune AI TH\\yt và bảo toàn 100% key bản quyền & cấu hình khách hàng cũ.",
-  "date": "2026-12-02T11:14:53.195Z",
-  "sha256": "448550b9cbce4a7ffd5b5987e69e9239d4f2244f0ff3246844ca22b91c8ca06a",
-  "size": 23737139,
+  "version": "2.0.26",
+  "tag": "v2.0.26",
+  "tag_name": "v2.0.26",
+  "name": "Tune AI Pro v2.0.26",
+  "notes": "Tune AI Pro v2.0.26 — Tự Động Đồng Bộ Tiện Ích YouTube Bridge for TH Audio 2.0 Qua OTA Cho Toàn Bộ Khách Hàng Cũ:\r\n- Nhúng sẵn 2 file tiện ích YouTube Bridge for TH Audio 2.0 (manifest.json + content.js) bên trong Tune AI Pro.exe: ngay khi máy khách cũ nhận OTA mở app lên, app tự động nâng cấp thư mục C:\\Tune AI TH\\yt (và C:\\Tune Pro\\yt nếu có) lên thẳng bản 2.0 — không cần chạy lại bộ cài Setup.\r\n- Giữ trọn vẹn đường đọc nhanh Win32 (<0.5ms, siêu nhẹ CPU, chạy mượt ngay cả khi thu nhỏ trình duyệt), icon Lưu Cấu Hình nhanh (💾), 7 núm mặc định khi cài mới, và bảo toàn 100% key bản quyền & dữ liệu khách hàng cũ.",
+  "date": "2026-12-02T13:50:45.100Z",
+  "sha256": "95918dc7f77552484ca2d1727e058705ac5f2e22e10ec63f42987187c0fe0b10",
+  "size": 23740886,
   "file": "Tune AI Pro.exe",
   "asset_name": "Tune.AI.Pro.exe",
-  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.25/Tune.AI.Pro.exe",
-  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.25/Tune.AI.Pro.exe"
+  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.26/Tune.AI.Pro.exe",
+  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.26/Tune.AI.Pro.exe"
 }
