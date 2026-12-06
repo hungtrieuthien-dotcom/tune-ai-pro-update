@@ -1,14 +1,14 @@
 {
-  "version": "2.0.26",
-  "tag": "v2.0.26",
-  "tag_name": "v2.0.26",
-  "name": "Tune AI Pro v2.0.26",
-  "notes": "Tune AI Pro v2.0.26 — Tự Động Đồng Bộ Tiện Ích YouTube Bridge for TH Audio 2.0 Qua OTA Cho Toàn Bộ Khách Hàng Cũ:\r\n- Nhúng sẵn 2 file tiện ích YouTube Bridge for TH Audio 2.0 (manifest.json + content.js) bên trong Tune AI Pro.exe: ngay khi máy khách cũ nhận OTA mở app lên, app tự động nâng cấp thư mục C:\\Tune AI TH\\yt (và C:\\Tune Pro\\yt nếu có) lên thẳng bản 2.0 — không cần chạy lại bộ cài Setup.\r\n- Giữ trọn vẹn đường đọc nhanh Win32 (<0.5ms, siêu nhẹ CPU, chạy mượt ngay cả khi thu nhỏ trình duyệt), icon Lưu Cấu Hình nhanh (💾), 7 núm mặc định khi cài mới, và bảo toàn 100% key bản quyền & dữ liệu khách hàng cũ.",
-  "date": "2026-12-02T13:50:45.100Z",
-  "sha256": "95918dc7f77552484ca2d1727e058705ac5f2e22e10ec63f42987187c0fe0b10",
-  "size": 23740886,
+  "version": "2.0.27",
+  "tag": "v2.0.27",
+  "tag_name": "v2.0.27",
+  "name": "Tune AI Pro v2.0.27",
+  "notes": "Tune AI Pro v2.0.27 — Vá Khẩn Lỗi Treo Tab Brave (\"Page Unresponsive\") Khi Mở Bài Karaoke Có 2 Dấu Cách (YouTube Bridge v2.1):\r\n- Nâng cấp tiện ích nhúng YouTube Bridge for TH Audio lên v2.1: gỡ bỏ hoàn toàn MutationObserver trên thẻ <title> và chuẩn hóa toàn bộ khoảng trắng kép (\"  \" -> \" \"), triệt tiêu 100% vòng lặp gây treo trình duyệt Brave/Chrome.\r\n- Tự động nâng cấp thư mục C:\\Tune AI TH\\yt (và C:\\Tune Pro\\yt nếu có) lên bản 2.1 ngay khi mở app sau khi cập nhật OTA — khách cũ chỉ cần tắt mở lại trình duyệt (hoặc bấm ↻ ở tiện ích) là hết treo ngay.\r\n- Bảo toàn 100% key bản quyền & toàn bộ cấu hình riêng của khách hàng cũ.",
+  "date": "2026-12-06T06:37:56.333Z",
+  "sha256": "d367f8b7405c618e7db77654aaa47e0d5b5565160172190a22b8c337a7eab08a",
+  "size": 23740718,
   "file": "Tune AI Pro.exe",
   "asset_name": "Tune.AI.Pro.exe",
-  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.26/Tune.AI.Pro.exe",
-  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.26/Tune.AI.Pro.exe"
+  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.27/Tune.AI.Pro.exe",
+  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.27/Tune.AI.Pro.exe"
 }
