@@ -1,14 +1,14 @@
 {
-  "version": "2.0.27",
-  "tag": "v2.0.27",
-  "tag_name": "v2.0.27",
-  "name": "Tune AI Pro v2.0.27",
-  "notes": "Tune AI Pro v2.0.27 — Vá Khẩn Lỗi Treo Tab Brave (\"Page Unresponsive\") Khi Mở Bài Karaoke Có 2 Dấu Cách (YouTube Bridge v2.1):\r\n- Nâng cấp tiện ích nhúng YouTube Bridge for TH Audio lên v2.1: gỡ bỏ hoàn toàn MutationObserver trên thẻ <title> và chuẩn hóa toàn bộ khoảng trắng kép (\"  \" -> \" \"), triệt tiêu 100% vòng lặp gây treo trình duyệt Brave/Chrome.\r\n- Tự động nâng cấp thư mục C:\\Tune AI TH\\yt (và C:\\Tune Pro\\yt nếu có) lên bản 2.1 ngay khi mở app sau khi cập nhật OTA — khách cũ chỉ cần tắt mở lại trình duyệt (hoặc bấm ↻ ở tiện ích) là hết treo ngay.\r\n- Bảo toàn 100% key bản quyền & toàn bộ cấu hình riêng của khách hàng cũ.",
-  "date": "2026-12-06T06:37:56.333Z",
-  "sha256": "d367f8b7405c618e7db77654aaa47e0d5b5565160172190a22b8c337a7eab08a",
-  "size": 23740718,
+  "version": "2.0.28",
+  "tag": "v2.0.28",
+  "tag_name": "v2.0.28",
+  "name": "Tune AI Pro v2.0.28",
+  "notes": "Tune AI Pro v2.0.28 — Thu Gọn Màn Hình Kích Hoạt Cho Laptop & Hiển Thị Ngày Kích Hoạt Trong App:\r\n- Tự động thu gọn & co giãn thông minh màn hình Lựa Chọn Phiên Bản (ChoiceWindow) và màn hình Kích Hoạt QR (LoginWindow) theo độ phân giải thực tế của laptop (1366x768, 125%–150% DPI), nằm gọn đẹp giữa màn hình không còn bị tràn.\r\n- Hiển thị gọn Ngày Kích Hoạt (📅 KH: DD/MM/YYYY) ngay góc dưới trái giao diện chính và thêm mục 🔑 Thông Tin Bản Quyền trong bánh răng cài đặt (hiện rõ Mã thiết bị + nút Copy, Gói bản quyền, Ngày giờ kích hoạt & Thời hạn).\r\n- Đồng bộ nâng cấp TH AUDIO KEYGEN (iPhone PWA & bản PC) hiển thị ngày giờ kích hoạt cho toàn bộ khách hàng cũ & mới, bảo toàn 100% key bản quyền & cấu hình khách hàng cũ.",
+  "date": "2026-12-11T18:29:20.475Z",
+  "sha256": "0209da92e5e145a7fadde358d525904f748f157248066dfb7d5228a5197da36f",
+  "size": 23747361,
   "file": "Tune AI Pro.exe",
   "asset_name": "Tune.AI.Pro.exe",
-  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.27/Tune.AI.Pro.exe",
-  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.27/Tune.AI.Pro.exe"
+  "url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.28/Tune.AI.Pro.exe",
+  "download_url": "https://github.com/hungtrieuthien-dotcom/tune-ai-pro-update/releases/download/v2.0.28/Tune.AI.Pro.exe"
 }
